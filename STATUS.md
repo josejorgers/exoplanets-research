@@ -1,0 +1,11 @@
+# Exoplanets Research — Status
+- **State:** backlog
+- **Type:** digital
+- **One-liner:** Pipeline that searches TESS sectors for transiting planets around nearby M dwarfs, vets signals and reports new candidates (sector 104 run, Zenodo DOI).
+- **Income hypothesis:** None direct: done for fun, content material and prestige.
+- **Current phase:** launched
+- **Last session:** 2026-10-21 — added Zenodo DOI
+- **Next action:** Write to other universities or the public exoplanet community (e.g. TESS follow-up / amateur observer groups) about candidate TIC 214311908.
+- **Blockers:** No response from Universidad de Alicante. A CTOI needs a publication first.
+- **Kill criterion:** Not applicable (hobby).
+- **Hours last 4 weeks:** unknown (16 commits over 5 days in the last 4 weeks)
