@@ -16,3 +16,6 @@ Two amateurs (Rabtsevich, TIC 4206066; Vora, TIC 402710280) got TESS attention i
 - Ryan Brown (independent researcher) published a 10-page report on TIC 214311908 on Zenodo on 2026-12-14 (10.5281/zenodo.23452846; self-declared date 2026-10-18). He found the dip in the neighbouring Mira's light curve. His P, depth and radius agree with ours; he adds Gaia DR4 and an FPP of 0.0008-0.0016. He does not cite us. Our Zenodo and GitHub release are dated 2026-10-21. ExoFOP (checked 2026-12-22) shows no TOI or CTOI within 10' of the target.
 - Hold-out test: an ephemeris from 2025-26 alone predicts the 2019-23 transits (stacked depth 0.91 ± 0.08 of the model, SNR 10.9, random phases ≤ 0.33), and the reverse holds too (0.94 ± 0.06). The transit-timing period, 5.691507 ± 0.000007 d, matches Brown's.
 - Pending Jose's decision: propose a joint note and CTOI to Brown, or publish separately and cite him.
+
+## 2026-12-22 — Joint-note proposal sent to Ryan Brown
+Emailed Brown (address from his public GitHub commits) proposing a joint RNAAS note with him as first author, a CTOI crediting both, and southern-observer outreach for 2027. Fallback if he declines or doesn't reply by 2027-01-31: our own note citing his report as an independent detection. The email text is in docs/rnaas/TIC214311908/email_brown_draft.md.
