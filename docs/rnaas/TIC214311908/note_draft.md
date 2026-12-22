@@ -8,6 +8,11 @@ at the end). Not submitted.** Before you submit:
   `parameters.json` (one MCMC run), not from `ctoi_parameters.json`; see "Number check". AAS journals allow AI-assisted writing only if the authors take full
   responsibility and disclose it (check the current AAS policy text). arXiv withdrew an amateur
   TESS candidate paper on 2026-10-22 (arXiv:2610.28575) for breaking its generative-AI rules.
+- [ ] **Brown (2026) found the same candidate independently** (Zenodo 10.5281/zenodo.23452846,
+  published 2026-12-14; ours 2026-10-21). The note must cite it and say both detections are
+  independent; the claim "we report a new candidate" no longer holds alone. Decide first whether
+  to write the note jointly with him (see STATUS.md). Also add the hold-out timing test
+  (`timing_check.md`): one sentence in §2.
 - [ ] Check every reference in ADS (the volume and page numbers below are from memory).
 - [ ] Word count ≤ 1,500, counting title, abstract (≤ 150), headers, caption, acknowledgments
   and references. The AAS word count is final. The draft below is about 1,210 words including

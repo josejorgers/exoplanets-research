@@ -11,3 +11,8 @@ Two amateurs (Rabtsevich, TIC 4206066; Vora, TIC 402710280) got TESS attention i
 
 ## 2026-12-02 — RNAAS note uses one MCMC run
 `ctoi_parameters.json` mixed two MCMC runs (summary.json rerun, chain not saved, and fit_samples.npz). They agree within 1 sigma, but the note uses only the saved chain (`docs/rnaas/TIC214311908/parameters.json`) so every number is reproducible: P = 5.691497 ± 0.000006 d, Rp = 4.8 ± 0.4 R⊕, b = 0.51. The CTOI script should be fixed the same way before the CTOI upload.
+
+## 2026-12-22 — Independent detection by Ryan Brown; past-transit test passed
+- Ryan Brown (independent researcher) published a 10-page report on TIC 214311908 on Zenodo on 2026-12-14 (10.5281/zenodo.23452846; self-declared date 2026-10-18). He found the dip in the neighbouring Mira's light curve. His P, depth and radius agree with ours; he adds Gaia DR4 and an FPP of 0.0008-0.0016. He does not cite us. Our Zenodo and GitHub release are dated 2026-10-21. ExoFOP (checked 2026-12-22) shows no TOI or CTOI within 10' of the target.
+- Hold-out test: an ephemeris from 2025-26 alone predicts the 2019-23 transits (stacked depth 0.91 ± 0.08 of the model, SNR 10.9, random phases ≤ 0.33), and the reverse holds too (0.94 ± 0.06). The transit-timing period, 5.691507 ± 0.000007 d, matches Brown's.
+- Pending Jose's decision: propose a joint note and CTOI to Brown, or publish separately and cite him.
