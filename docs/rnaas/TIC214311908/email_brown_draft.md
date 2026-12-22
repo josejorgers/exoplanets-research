@@ -10,13 +10,14 @@ Decided: he is offered first author; link the repo, no attachments.
 
 ---
 
-**Subject:** TIC 214311908: independent detection, and a proposal for a joint note and CTOI
+Subject: TIC 214311908: independent detection, and a proposal for a joint note and CTOI
 
 Dear Ryan,
 
-I read your report on TIC 214311908 (Zenodo 10.5281/zenodo.23452846) with great interest (your
-address comes from your public GitHub commits; I hope that's all right), and some surprise: I found the same signal independently, in a different way. I'm a data scientist
-in Alicante, Spain, and I do this as a hobby, like you, it seems.
+I read your report on TIC 214311908 (Zenodo 10.5281/zenodo.23452846) with great interest, and
+some surprise: I found the same signal independently, in a different way. I'm a data scientist
+in Alicante, Spain, and I do this as a hobby, like you, it seems. (I found your address in your
+public GitHub commits; I hope that's all right.)
 
 The candidate came out of a systematic search of TESS Sector 104. I ran TLS on the QLP light curves
 of 4,694 M dwarfs within 100 pc and calibrated the search with 1,000 injected transits. The search
@@ -30,14 +31,14 @@ Your analysis goes much further than mine, especially the Gaia DR4 astrometry an
 deblending pipelines and the injection-calibrated localisation. A few things from my side could
 complement it:
 
-- **An independent detection** with a different algorithm, on the target's own QLP light curve
+- An independent detection with a different algorithm, on the target's own QLP light curve
   rather than the Mira's.
-- **Survey context.** The candidate comes from a search with measured completeness, which may
+- Survey context. The candidate comes from a search with measured completeness, which may
   help with the occurrence argument in your introduction.
-- **Constant depth in the QLP photometry.** QLP depths are constant across all six sectors
+- Constant depth in the QLP photometry. QLP depths are constant across all six sectors
   (2019–2026). That supports your reading that the deeper 2026 transits in the PRF photometry
   are a modelling effect.
-- **A hold-out test.** An ephemeris fitted to 2025–26 alone recovers the 2019–23 transits at the
+- A hold-out test. An ephemeris fitted to 2025–26 alone recovers the 2019–23 transits at the
   model depth (0.91 ± 0.08, SNR 10.9), and the reverse also holds. My transit-timing period,
   5.691507 ± 0.000007 d, matches yours.
 
@@ -48,11 +49,11 @@ compare set-ups.
 As far as I can tell, neither of us can submit a CTOI yet: ExoFOP now requires a peer-reviewed
 publication, and an RNAAS note that cites published methods qualifies. So my proposal is:
 
-1. **A joint RNAAS note** reporting both independent detections, with your DR4 analysis at its
+1. A joint RNAAS note reporting both independent detections, with your DR4 analysis at its
    core and you as first author. I'm happy to do the drafting, the figure and the submission
    work if that helps.
-2. **A CTOI on ExoFOP** once the note is out, crediting both of us.
-3. **Finding southern-hemisphere observers** for the 2027 transits. Your two-band, small-aperture
+2. A CTOI on ExoFOP once the note is out, crediting both of us.
+3. Finding southern-hemisphere observers for the 2027 transits. Your two-band, small-aperture
    transit is the top priority, and I can do the outreach (TFOP SG1, amateur networks).
 
 If you'd prefer to publish on your own, I understand. In that case I'd cite your report as an
