@@ -4,8 +4,8 @@
 - **One-liner:** Pipeline that searches TESS sectors for transiting planets around nearby M dwarfs, vets signals and reports new candidates (sector 104 run, Zenodo DOI).
 - **Income hypothesis:** None direct: done for fun, content material and prestige.
 - **Current phase:** launched
-- **Last session:** 2026-10-21 — added Zenodo DOI
-- **Next action:** Write to other universities or the public exoplanet community (e.g. TESS follow-up / amateur observer groups) about candidate TIC 214311908.
-- **Blockers:** No response from Universidad de Alicante. A CTOI needs a publication first.
+- **Last session:** 2026-12-02 — researched the DDT route amateurs used; RNAAS draft written, numbers checked against data, Figure 1 made (`docs/rnaas/TIC214311908/`)
+- **Next action:** Rewrite the RNAAS draft in your own words and check references in ADS (figure and numbers done), then submit (free). After that: Zenodo preprint + public post (r/exoplanets, Planet Hunters TESS forum) asking southern observers for the 2027-02-19 to 04-17 transits. Code-agent task: make `scripts/ctoi_TIC214311908.py` use a single fit run (see note_draft.md, "Number check").
+- **Blockers:** CTOI needs a peer-reviewed publication (an RNAAS citing published methods counts) plus ExoFOP upload approval. TESS DDT (the route amateurs used, 2-min cadence request) is not possible yet: target not observed again through Sector 134. Target at Dec −51°: not observable from Spain, needs southern observers. Universidad de Alicante never replied. The newsletter finale depends on this outreach (decided 2026-11-12).
 - **Kill criterion:** Not applicable (hobby).
 - **Hours last 4 weeks:** unknown (16 commits over 5 days in the last 4 weeks)
