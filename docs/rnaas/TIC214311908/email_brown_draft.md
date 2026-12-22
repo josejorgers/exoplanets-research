@@ -1,9 +1,10 @@
 # Email draft to Ryan Brown (not sent)
 
-**Contact: none found (checked 2026-12-22).** There is no email, ORCID or website in the Zenodo
-record (10.5281/zenodo.23452846), the report PDF, or any of the 2,067 text files in his analysis
-archive, including its README. The GitHub account `rybr00159` that mentioned the candidate has been
-deleted, and a web search found nothing. See STATUS.md for the routes left.
+**Contact (found 2026-12-22):** the commit email of GitHub user `rybr00159` (author name
+"Ryan Brown", in the public commits of their repos). The same account had a repo
+(`Space_ChatGPT`, since removed) about this candidate. The address is deliberately not written
+here because this repo is public; see the conversation of 2026-12-22 or run
+`gh api repos/rybr00159/Roll20/commits --jq '.[0].commit.author'`.
 
 Decided: he is offered first author; link the repo, no attachments.
 
@@ -13,8 +14,8 @@ Decided: he is offered first author; link the repo, no attachments.
 
 Dear Ryan,
 
-I read your report on TIC 214311908 (Zenodo 10.5281/zenodo.23452846) with great interest, and
-some surprise: I found the same signal independently, in a different way. I'm a data scientist
+I read your report on TIC 214311908 (Zenodo 10.5281/zenodo.23452846) with great interest (your
+address comes from your public GitHub commits; I hope that's all right), and some surprise: I found the same signal independently, in a different way. I'm a data scientist
 in Alicante, Spain, and I do this as a hobby, like you, it seems.
 
 The candidate came out of a systematic search of TESS Sector 104. I ran TLS on the QLP light curves

@@ -5,7 +5,7 @@
 - **Income hypothesis:** None direct: done for fun, content material and prestige.
 - **Current phase:** launched
 - **Last session:** 2026-12-22 — found an independent report on the same candidate (Ryan Brown, Zenodo, 2026-12-14); hold-out timing test passed (`docs/rnaas/TIC214311908/timing_check.md`)
-- **Next action:** Find a way to reach Ryan Brown: no email, ORCID or website anywhere in his Zenodo record, report or analysis archive (checked 2026-12-22), and his GitHub account is deleted. Options: ask Zenodo support to forward a message; a public post (r/exoplanets) naming his report and ours. The email is ready in `docs/rnaas/TIC214311908/email_brown_draft.md`.
+- **Next action:** Send the email to Ryan Brown from your own account (address: commit email of GitHub user rybr00159; text in `docs/rnaas/TIC214311908/email_brown_draft.md`). Then wait for his reply before rewriting the RNAAS draft.
 - **Blockers:** Another independent researcher (Ryan Brown) published a detailed report on the same candidate on 2026-12-14 (Zenodo 10.5281/zenodo.23452846); we were public first (2026-10-21), neither has a CTOI. CTOI needs a peer-reviewed publication (an RNAAS citing published methods counts) plus ExoFOP upload approval. TESS DDT (the route amateurs used, 2-min cadence request) is not possible yet: target not observed again through Sector 134. Target at Dec −51°: not observable from Spain, needs southern observers. Universidad de Alicante never replied. The newsletter finale depends on this outreach (decided 2026-11-12).
 - **Kill criterion:** Not applicable (hobby).
 - **Hours last 4 weeks:** unknown (16 commits over 5 days in the last 4 weeks)
