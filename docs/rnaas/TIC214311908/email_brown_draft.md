@@ -1,11 +1,11 @@
 # Email draft to Ryan Brown (not sent)
 
-**How to reach him:** the Zenodo record (10.5281/zenodo.23452846) lists no email or ORCID. Try the
-README in his analysis archive (`TIC214311908_analysis_v1.0.zip`), then Zenodo's contact form on
-the record page. The GitHub account `rybr00159` that mentioned the candidate has been deleted.
+**Contact: none found (checked 2026-12-22).** There is no email, ORCID or website in the Zenodo
+record (10.5281/zenodo.23452846), the report PDF, or any of the 2,067 text files in his analysis
+archive, including its README. The GitHub account `rybr00159` that mentioned the candidate has been
+deleted, and a web search found nothing. See STATUS.md for the routes left.
 
-**Choices for you, marked [ ] below:** author order and the attachment list. Read it and rewrite
-anything that doesn't sound like you before sending.
+Decided: he is offered first author; link the repo, no attachments.
 
 ---
 
@@ -48,8 +48,8 @@ As far as I can tell, neither of us can submit a CTOI yet: ExoFOP now requires a
 publication, and an RNAAS note that cites published methods qualifies. So my proposal is:
 
 1. **A joint RNAAS note** reporting both independent detections, with your DR4 analysis at its
-   core. [ ] *You as first author* / [ ] *order to be agreed*. I'm happy to do the drafting,
-   the figure and the submission work if that helps.
+   core and you as first author. I'm happy to do the drafting, the figure and the submission
+   work if that helps.
 2. **A CTOI on ExoFOP** once the note is out, crediting both of us.
 3. **Finding southern-hemisphere observers** for the 2027 transits. Your two-band, small-aperture
    transit is the top priority, and I can do the outreach (TFOP SG1, amateur networks).
@@ -64,6 +64,3 @@ José Jorge Rodríguez Salgado
 Alicante, Spain
 ORCID 0009-0003-1595-6961
 https://github.com/josejorgers/exoplanets-research
-
-[ ] Attach: `fig1.pdf` (fold, per-sector depths, neighbours) and `timing_check.md`, or just link
-the repo.
