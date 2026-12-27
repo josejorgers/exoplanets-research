@@ -4,8 +4,8 @@
 - **One-liner:** Pipeline that searches TESS sectors for transiting planets around nearby M dwarfs, vets signals and reports new candidates (sector 104 run, Zenodo DOI).
 - **Income hypothesis:** None direct: done for fun, content material and prestige.
 - **Current phase:** launched
-- **Last session:** 2026-12-22 — emailed Ryan Brown proposing a joint RNAAS note (him first author) + CTOI + observer outreach
-- **Next action:** Rewrite the RNAAS draft v2 (own note, cites Brown) in your own words and check references. Meanwhile wait for Ryan Brown's reply (emailed 2026-12-22). If no reply by 2027-01-07, send one short follow-up; if still none by 2027-01-31, publish our own RNAAS note citing his report as an independent detection.
+- **Last session:** 2026-12-27 — Ryan Brown replied: accepts the joint RNAAS note (him first author, we draft). His Mira-dilution point checked and confirmed for per-transit depths (mean depth unchanged; docs/rnaas/TIC214311908/dilution_check.md)
+- **Next action:** Send the reply to Brown (docs/rnaas/TIC214311908/email_brown_reply_draft.md) with per-sector depths, hold-out test and TRICERATOPS inputs. Then turn draft v2 into a joint note (Brown first author) using his Mira-modelled depths.
 - **Blockers:** Another independent researcher (Ryan Brown) published a detailed report on the same candidate on 2026-12-14 (Zenodo 10.5281/zenodo.23452846); we were public first (2026-10-21), neither has a CTOI. CTOI needs a peer-reviewed publication (an RNAAS citing published methods counts) plus ExoFOP upload approval. TESS DDT (the route amateurs used, 2-min cadence request) is not possible yet: target not observed again through Sector 134. Target at Dec −51°: not observable from Spain, needs southern observers. Universidad de Alicante never replied. The newsletter finale depends on this outreach (decided 2026-11-12).
 - **Kill criterion:** Not applicable (hobby).
 - **Hours last 4 weeks:** unknown (16 commits over 5 days in the last 4 weeks)

@@ -19,3 +19,8 @@ Two amateurs (Rabtsevich, TIC 4206066; Vora, TIC 402710280) got TESS attention i
 
 ## 2026-12-22 — Joint-note proposal sent to Ryan Brown
 Emailed Brown (address from his public GitHub commits) proposing a joint RNAAS note with him as first author, a CTOI crediting both, and southern-observer outreach for 2027. Fallback if he declines or doesn't reply by 2027-01-31: our own note citing his report as an independent detection. The email text is in docs/rnaas/TIC214311908/email_brown_draft.md.
+
+## 2026-12-27 — Brown accepts the joint note; Mira dilution confirmed
+- Brown replied: joint RNAAS note, him first author, we draft and do observer outreach.
+- His point checked: QLP's fixed deblending lets the Mira's pulsation into the target flux, so per-transit ratio depths anticorrelate with the trend level (r = -0.70). The absolute-drop correction removes it (r = -0.02); the mean depth changes by 0.5% (docs/rnaas/TIC214311908/dilution_check.md). The joint note should use his Mira-modelled depths and his DR4 FPP; our TRICERATOPS result is a cross-check only.
+- The rnaas-note branch is pushed to GitHub so the reply can link the checks. Keep it until the note is out. The draft notes and email drafts on it are public too.
