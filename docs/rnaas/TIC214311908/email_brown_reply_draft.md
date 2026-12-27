@@ -29,5 +29,7 @@ Our FPP was 0.09 +/- 0.05 over five runs, so I also found it unstable. Since the
 
 I'll send you a first draft in January.
 
+Merry Christmas (a little late) and a happy New Year!
+
 Best regards,
 José
