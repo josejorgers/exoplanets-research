@@ -9,7 +9,9 @@ Subject: Re: TIC 214311908 joint RNAAS note
 
 Dear Ryan,
 
-Thank you for the reply, and I hope you had a good time with your family. I'm glad you'd like to do the joint note. I'll draft it with you as first author and send it to you for comments, and I'll start looking for southern observers using the windows in Table 3 of your report.
+Thank you for the reply, and I hope you had a good time with your family. I'm glad you'd like to do the joint note. I'll draft it with you as first author and send it to you for comments.
+
+For the southern observers, could we split the search? Since I'm doing the drafting, it would help a lot if you could lead this part, or at least share it. I could write to TFOP SG1, and you could approach the amateur networks (for example Exoplanet Watch and the AAVSO exoplanet section) using the windows in Table 3 of your report. If you already have contacts in the south, even better. Let me know which channels you'd like to take.
 
 You were right about the QLP depths. The QLP flux of the target swings by tens of percent within each sector, which is the Mira leaking through the fixed deblending. Over 17 transits, the depth measured relative to the local trend anticorrelates with the trend level (r = -0.70). When I use the absolute drop instead, the correlation goes away (r = -0.02) and the transit-to-transit scatter falls from 3,270 to 2,390 ppm. The mean depth changes by only 0.5%, so the radius doesn't move, but that still assumes the catalogue flux of the target is right, which only a model of the Mira's flux can check. For the note I'd suggest we use your cleaned light curve for the depths. The per-transit and per-sector values are here:
 https://github.com/josejorgers/exoplanets-research/blob/rnaas-note/docs/rnaas/TIC214311908/dilution_check.md
